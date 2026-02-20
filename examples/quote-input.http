@@ -1,0 +1,20 @@
+POST / HTTP/1.1
+Host: localhost:8787
+Content-Type: application/json
+
+{
+  "type": "container",
+  "tw": "text-xl bg-white w-full h-full grid place-items-center whitespace-pre-line p-8",
+  "children": [
+    {
+      "type": "text",
+      "tw": "text-2xl text-center mb-4",
+      "style": { "textDecoration": "underline" },
+      "text": "אליעזר בן יהודה"
+    },
+    {
+      "type": "text",
+      "text": "שני דברים מצערים אותי, ואיני יכול להתנחם בגינם: שלא נולדתי בירושלים, אפילו לא בארץ ישראל, ושהמילים הראשונות שיצאו את פי לא נאמרו בעברית."
+    }
+  ]
+}

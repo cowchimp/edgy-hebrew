@@ -1,0 +1,19 @@
+{
+  "name": "edgy-herbrew",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@takumi-rs/helpers": "^0.45.2",
+    "@takumi-rs/wasm": "^0.45.1"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "wrangler": "~4.46.0"
+  }
+}

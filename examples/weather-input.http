@@ -1,0 +1,426 @@
+POST / HTTP/1.1
+Host: localhost:8787
+Content-Type: application/json
+
+{
+  "type": "container",
+  "children": [
+    {
+      "type": "container",
+      "children": [
+        {
+          "type": "text",
+          "text": "יום שישי, 20 בפברואר 2026",
+          "tw": "text-lg text-gray-600 mb-1"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "10% גשם",
+              "tw": "text-2xl font-bold text-gray-800"
+            },
+            {
+              "type": "text",
+              "text": "13.5° - 21.0°",
+              "tw": "text-2xl font-bold text-gray-800"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-2xl font-bold text-gray-800"
+            }
+          ],
+          "tw": "flex flex-row gap-5"
+        }
+      ],
+      "tw": "flex flex-col justify-center items-center py-2 border-b border-gray-600"
+    },
+    {
+      "type": "container",
+      "children": [
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "06:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "לילה בהיר",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "13.5°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "07:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "13.7°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "08:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "14.7°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "09:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "16.3°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "10:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "17.9°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "11:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "19.3°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "12:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "20.4°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "13:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "21.0°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "14:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "20.5°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "15:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "20.2°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "16:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "19.6°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "17:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "שמשי",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "18.7°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "18:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "לילה בהיר",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "17.9°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "19:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "לילה בהיר",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "17.5°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "20:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "לילה בהיר",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "17.3°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "21:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "לילה בהיר",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "17.0°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "22:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "לילה בהיר",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "16.6°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "text",
+              "text": "23:00",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "לילה בהיר",
+              "tw": "text-xs text-gray-900 text-center leading-tight"
+            },
+            {
+              "type": "text",
+              "text": "16.2°",
+              "tw": "text-sm font-medium"
+            }
+          ],
+          "tw": "flex flex-col items-center gap-0.5 border border-gray-600 py-1 px-[1px]"
+        }
+      ],
+      "tw": "grid grid-cols-6 gap-0"
+    }
+  ],
+  "tw": "flex flex-col bg-white w-full h-full"
+}
